@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "vizualer",
+  "version": "${version}",
+  "name": "Vizualer",
+  "description": "Visual client mod: dynamic island with music, block outline, particles, China hat, jump rings, HP/armor/crop indicators, friends marks and a big settings menu (Right Shift).",
+  "authors": ["Vizualer"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.vizualer.VizualerClient"]
+  },
+  "mixins": ["vizualer.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.11.3",
+    "fabric": "*",
+    "minecraft": "1.16.x",
+    "java": ">=8"
+  }
+}

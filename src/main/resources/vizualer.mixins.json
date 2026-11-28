@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.vizualer.mixin",
+  "compatibilityLevel": "JAVA_8",
+  "client": [
+    "KeyboardMixin",
+    "CameraMixin",
+    "EntityMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
